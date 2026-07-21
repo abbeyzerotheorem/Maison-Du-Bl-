@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export function SiteHeader({ config }: { config: BakeryConfig }) {
   return (
-    <header className="sticky top-0 z-40 border-b border-[#1E1B18]/10 bg-[#FAF8F5]/88 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-[#1E1B18]/10 bg-[#FAF8F5]/90 backdrop-blur-md">
       <div className="container-shell flex min-h-20 items-center justify-between gap-5">
         <a href="#" className="flex min-h-12 items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E1B18]">
           <span className="grid h-11 w-11 place-items-center rounded-full bg-[#D4A373] text-[#1E1B18]">
@@ -22,7 +22,7 @@ export function SiteHeader({ config }: { config: BakeryConfig }) {
             <a
               key={item.href}
               href={item.href}
-              className="min-h-12 rounded-full px-4 py-3 text-sm font-semibold text-[#1E1B18]/76 transition hover:bg-[#E6DFD3] hover:text-[#1E1B18] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E1B18]"
+              className="min-h-12 rounded-full px-4 py-3 text-sm font-semibold text-[#1E1B18] transition hover:bg-[#E6DFD3] hover:text-[#1E1B18] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E1B18]"
             >
               {item.label}
             </a>

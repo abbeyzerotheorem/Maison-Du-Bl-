@@ -110,7 +110,7 @@ export const bakeryConfig = {
         nextBakeTime: "08:30 AM",
         dietaryTags: ["VG", "Nut-Free"],
         image: {
-          src: "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=1200&q=85",
+          src: "/CountrySourdough.jpeg",
           alt: "Rustic sourdough bread with a crisp scored crust"
         },
         upsellPrompt: "Add cultured honey butter for the first slice at home."
@@ -126,7 +126,7 @@ export const bakeryConfig = {
         nextBakeTime: "11:15 AM",
         dietaryTags: ["VG"],
         image: {
-          src: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85",
+          src: "/OliveFougasse.jpeg",
           alt: "Golden artisan bread resting on parchment"
         },
         upsellPrompt: "Pair with fig preserve for an effortless cheese board."
@@ -142,7 +142,7 @@ export const bakeryConfig = {
         nextBakeTime: "09:00 AM",
         dietaryTags: ["Contains Nuts"],
         image: {
-          src: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85",
+          src: "/AlmondCroissant.jpeg",
           alt: "Flaky almond croissants dusted with sugar"
         },
         upsellPrompt: "Make it a morning ritual with a cardamom latte."
@@ -158,7 +158,7 @@ export const bakeryConfig = {
         nextBakeTime: "10:30 AM",
         dietaryTags: ["V"],
         image: {
-          src: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=1200&q=85",
+          src: "/PeachKouign.jpeg",
           alt: "Golden laminated pastries arranged on a marble counter"
         },
         upsellPrompt: "Add a jar of vanilla peach jam while the fruit is in season."
@@ -174,7 +174,7 @@ export const bakeryConfig = {
         nextBakeTime: "12:00 PM",
         dietaryTags: ["Contains Nuts"],
         image: {
-          src: "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1200&q=85",
+          src: "/PistachioParis-Brest.jpeg",
           alt: "Elegant patisserie display with fruit and cream desserts"
         },
         upsellPrompt: "Reserve two with espresso for an afternoon table."
@@ -190,7 +190,7 @@ export const bakeryConfig = {
         nextBakeTime: "Tomorrow 09:45 AM",
         dietaryTags: ["V", "Nut-Free"],
         image: {
-          src: "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=1200&q=85",
+          src: "/LemonVerbenaTart.jpeg",
           alt: "Bright lemon tart with glossy meringue"
         },
         upsellPrompt: "Ask the counter to hold one from tomorrow's first tray."
@@ -206,7 +206,7 @@ export const bakeryConfig = {
         nextBakeTime: "11:45 AM",
         dietaryTags: ["V"],
         image: {
-          src: "https://images.unsplash.com/photo-1541599188778-cdc73298e8fd?auto=format&fit=crop&w=1200&q=85",
+          src: "/WildMushroomGalette.jpeg",
           alt: "Savory pastry with golden folded edges"
         },
         upsellPrompt: "Add a chilled sparkling tea for the lunch walk."
@@ -222,7 +222,7 @@ export const bakeryConfig = {
         nextBakeTime: "01:00 PM",
         dietaryTags: ["V", "Nut-Free"],
         image: {
-          src: "https://images.unsplash.com/photo-1528736235302-52922df5c122?auto=format&fit=crop&w=1200&q=85",
+          src: "/TomatoBasilTartine.jpeg",
           alt: "Open-faced artisan tartine with tomatoes and herbs"
         },
         upsellPrompt: "Finish with a salted chocolate sable from the jar."
@@ -236,7 +236,7 @@ export const bakeryConfig = {
     body:
       "Guide guests from inspiration to inquiry with a calm multi-step flow designed for premium event bookings and clear follow-up.",
     image: {
-      src: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1600&q=85",
+      src: "/cateringatelier.jpeg",
       alt: "A luxury celebration cake finished with berries and cream"
     },
     highlights: ["Three-tier tasting cakes", "Breakfast pastry boards", "Corporate gifting towers"],
@@ -256,7 +256,7 @@ export const bakeryConfig = {
     body:
       "Maison Du Ble is built around patient technique: levains are fed before dawn, butter blocks are rolled cold, and fruit is chosen for fragrance before color.",
     image: {
-      src: "https://images.unsplash.com/photo-1606851091851-e8c8c0fca5ba?auto=format&fit=crop&w=1600&q=85",
+      src: "/makingdough.jpeg",
       alt: "A baker shaping dough by hand on a floured wooden table"
     },
     points: [

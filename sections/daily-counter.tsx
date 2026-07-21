@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Coffee, Flame, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import type { BakeryConfig, InventoryStatus, MenuItem } from "@/types/bakery";
 import { cn } from "@/lib/utils";
@@ -25,7 +26,7 @@ function PastryCard({ item, config }: { item: MenuItem; config: BakeryConfig }) 
       whileHover={soldOut ? undefined : { y: -6, scale: 1.01 }}
       transition={{ duration: 0.28 }}
       className={cn(
-        "group overflow-hidden rounded-2xl border border-[#1E1B18]/10 bg-white luxury-shadow",
+        "group flex flex-col overflow-hidden rounded-2xl border border-[#1E1B18]/10 bg-white luxury-shadow",
         soldOut && "opacity-72"
       )}
     >
@@ -39,23 +40,27 @@ function PastryCard({ item, config }: { item: MenuItem; config: BakeryConfig }) 
           </Badge>
         </div>
       </div>
-      <div className="p-5">
-        <div className="flex items-start justify-between gap-4">
-          <h3 className="font-serif text-2xl font-bold leading-tight">{item.title}</h3>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="flex items-start justify-between gap-3">
+          <h3 className="font-serif text-xl font-bold leading-snug">{item.title}</h3>
           <p className="shrink-0 rounded-full bg-[#FAF8F5] px-3 py-1 text-sm font-bold">{item.price}</p>
         </div>
-        <p className="mt-3 text-sm leading-7 text-[#1E1B18]/72">{item.description}</p>
-        <p className="mt-4 text-xs font-semibold uppercase tracking-[0.12em] text-[#5E695C]">{item.ingredients}</p>
-        <div className="mt-5 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5">
           {item.dietaryTags.map((tag) => (
-            <Badge key={tag} className="min-h-7 bg-[#FAF8F5] px-2.5 text-[11px]">
+            <Badge key={tag} className="min-h-7 bg-[#E6DFD3] px-2.5 text-[11px]">
               {tag}
             </Badge>
           ))}
         </div>
-        <div className="mt-5 rounded-2xl bg-[#FAF8F5] p-4 text-sm font-semibold text-[#1E1B18]">
-          <Coffee className="mr-2 inline h-4 w-4 text-[#5E695C]" aria-hidden="true" />
-          {item.upsellPrompt}
+        <div className="mt-auto pt-4">
+          {soldOut ? (
+            <p className="text-center text-sm font-semibold text-[#1E1B18]/40">Sold out for today</p>
+          ) : (
+            <Button variant="outline" className="w-full" disabled={soldOut}>
+              <Coffee className="h-4 w-4" aria-hidden="true" />
+              Add to Order
+            </Button>
+          )}
         </div>
       </div>
     </motion.article>
