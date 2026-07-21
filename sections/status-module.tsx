@@ -41,7 +41,7 @@ export function StatusModule({ config }: { config: BakeryConfig }) {
             </span>
           </p>
         </div>
-        <Button asChild variant="default">
+        <Button asChild variant="default" className="text-white">
           <a href={config.contact.googleMapsLink} target="_blank" rel="noreferrer">
             <Navigation className="h-5 w-5" aria-hidden="true" />
             {config.statusModule.routingLabel}
